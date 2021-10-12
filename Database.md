@@ -28,3 +28,18 @@ To add the table to the admin page we have to go to the admin.py file and add:
 admin.site.register(TABLE_NAME)
 
 After reloading the admin page we should be able to see the updated table.
+
+## Importing and exporting the database
+
+To do these simple tasks I'm going to use the tool pgAdmin 4, included with PostgreSQL14.
+
+### Export
+
+To export the database we will have to right click and backup the database that we want. If we're asked for the binary paths we have to go to File > Preferences > Paths and there we will set the path to PostgreSQL\14\bin . (Default C:\Program Files\PostgreSQL\14\bin)
+Where we have to select a filename we can write the full path to the file location or we can click on the three dots to the side to see the explorer menu.
+After that, use the role name postgres (as it's our superuser). The other fields don't have to be filled.
+
+### Import
+
+To import the database we will right click and create a new database with the name of the database that we are importing and the user as postgres.
+After creating the database we will right click on it and select the Restore option where we will look for the backup file. Then we set once more the user as postgres and we will have our data base imported.
