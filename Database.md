@@ -32,7 +32,7 @@ After reloading the admin page we should be able to see the updated table.
 ## Importing and exporting the database
 
 To do these simple tasks I'm going to use the tool pgAdmin 4, included with PostgreSQL14.
-You should be able to find a database backup on the resources channel of Discord.
+You should be able to find a database backup on the resources channel of the Discord server.
 
 ### Export
 
