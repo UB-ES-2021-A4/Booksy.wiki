@@ -1,6 +1,8 @@
 ## Which database are we using?
 
-In this project we're using PostgreSQL. PostgreSQL is a relational database, so it has limitations like being unable to create lists inside a table. Because of these limitations sometimes we have to think outside the typical programming solutions that we do.
+In this project we're using [PostgreSQL 14](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads) (Click to download). PostgreSQL is a relational database, so it has limitations like being unable to create lists inside a table. Because of these limitations sometimes we have to think outside the typical programming solutions that we do.
+
+
 
 Without further ado, we'll explain how to add or modify tables with Django.
 
