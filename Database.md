@@ -46,3 +46,10 @@ After that, use the role name postgres (as it's our superuser). The other fields
 
 To import the database we will right click and create a new database with the name of the database that we are importing and the user as postgres.
 After creating the database we will right click on it and select the Restore option where we will look for the backup file. Then we set once more the user as postgres and we will have our data base imported.
+
+
+# Database model
+
+The actual model we're trying to follow is the next one:
+
+![](https://user-images.githubusercontent.com/17302041/137208003-5a50dd42-fda5-4aa2-b776-77c2b2a464c2.png)
