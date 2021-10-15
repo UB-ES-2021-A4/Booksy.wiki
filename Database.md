@@ -1,8 +1,6 @@
 ## Which database are we using?
 
-In this project we're using [PostgreSQL 14](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads) (Click to download). PostgreSQL is a relational database, so it has limitations like being unable to create lists inside a table. Because of these limitations sometimes we have to think outside the typical programming solutions that we do.
-
-
+In this project we're using [PostgreSQL 14](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads) and SQLite3. PostgreSQL is a relational database, so it has limitations like being unable to create lists inside a table. Because of these limitations sometimes we have to think outside the typical programming solutions that we do. SQLite3 is also a relational Database, but it'll only be used for the development of the project.
 
 Without further ado, we'll explain how to add or modify tables with Django.
 
@@ -11,13 +9,16 @@ Without further ado, we'll explain how to add or modify tables with Django.
 In order to add a table we have to create a class that uses a Django.models in the models.py file inside an app. Inside the class that we've done we can declare the columns that the table will use.
 After adding the new table, or modifying an existing one, we have to do the next commands on our console:
 
-python manage.py makemigrations
+python manage.py makemigrations <app>
 
 And after everything checks all right:
 
 python manage.py migrate
 
 After these steps you should find in the database that you have updated the tables.
+
+It's important to do these commands before using the database as it should never be uploaded to the 
+
 
 ## Admin page
 
