@@ -17,7 +17,7 @@ python manage.py migrate
 
 After these steps you should find in the database that you have updated the tables.
 
-It's important to do these commands before using <span style="font-size:larger;">**the database as it should never be uploaded to the repository**</span>.
+It's important to do these commands before using <span style="font-size:large;">**the database as it should never be uploaded to the repository**</span>.
 
 
 ## Admin page
