@@ -17,7 +17,7 @@ python manage.py migrate
 
 After these steps you should find in the database that you have updated the tables.
 
-It's important to do these commands before using **the database as it should never be uploaded to the repository**. 
+It's important to do these commands before using ### **the database as it should never be uploaded to the repository**. 
 
 
 ## Admin page
