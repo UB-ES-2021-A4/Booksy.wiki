@@ -4,6 +4,9 @@ In this project we're using [PostgreSQL 14](https://www.enterprisedb.com/downloa
 
 Without further ado, we'll explain how to add or modify tables with Django.
 
+## Important for development
+Before trying to execute the project, remember to use the command python manage.py makemigrations <app> of all the apps of the project. If you don't do it then you'll have problems with missing tables.
+
 ## Adding or modifying tables
 
 In order to add a table we have to create a class that uses a Django.models in the models.py file inside an app. Inside the class that we've done we can declare the columns that the table will use.
