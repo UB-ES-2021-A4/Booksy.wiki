@@ -1,4 +1,4 @@
-### Before deployment:
+
 
 ### Frontend:
 
@@ -43,6 +43,7 @@ For debugging you can check the logs of heroku with:
 `$ heroku logs -a booksy-es2021`
 
 ### Notes
+- You can check deployment branch as an example of how it should look like. 
 
 We are using heroku's free plan, which have the following limitations:
 
