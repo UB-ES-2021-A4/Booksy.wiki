@@ -1,0 +1,51 @@
+### Before deployment:
+
+### Frontend:
+
+Everytime we change the frontend we need to do the following steps to show them on heroku:
+
+`$ npm run build`
+
+This will generate a **build** folder. 
+Inside this folder you will find a folder called **static**.
+Copy the static folder to the root of the project (It should be on the same level as manage.py/requirements.txt)
+
+Now create a folder called **templates**, copy to this folder the index.html file that you will find on your build folder.
+
+### How to deploy on heroku: 
+
+First of all we will need the heroku client, if u don't have it download it here: https://devcenter.heroku.com/articles/heroku-cli#download-and-install
+
+Once installed you have to log in our account of heroku with the next command:
+
+`$ heroku login`
+
+After you put the credentials link your local repository to heroku:
+
+`$ heroku git:remote -a booksy-es2021`
+
+Now you can start the deployment: 
+
+* `$ git add *`
+* `$ git commit -a -m "your-commit-message"`
+* `$ git push heroku HEAD:master`
+
+The application should now be deployed.
+
+Open it with: 
+
+`heroku open -a booksy-es2021`
+
+### LOGS 
+
+For debugging you can check the logs of heroku with:
+
+`$ heroku logs -a booksy-es2021`
+
+### Notes
+
+We are using heroku's free plan, which have the following limitations:
+
+* The application “sleeps” after 30 minutes of inactivity. The first access after it might be slow.
+* The free PostgreSQL database has a limitation of 10K rows.
+* Heroku deploys in https protocol, instead of http. So all the links must be changed to https protocol
