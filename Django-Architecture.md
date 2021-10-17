@@ -1,0 +1,1 @@
+## Working Structure of Django MTV Architecture
