@@ -1,5 +1,3 @@
-
-
 ### Frontend:
 
 Everytime we change the frontend we need to do the following steps to show them on heroku:
@@ -8,9 +6,17 @@ Everytime we change the frontend we need to do the following steps to show them 
 
 This will generate a **build** folder. 
 Inside this folder you will find a folder called **static**.
-Copy the static folder to the root of the project (It should be on the same level as manage.py/requirements.txt)
+Copy the static folder to the root of the project (It should be on the same level as manage.py and requirements.txt)
 
 Now create a folder called **templates**, copy to this folder the index.html file that you will find on your build folder.
+
+### Database:
+
+Every time we change the database we need to perform the following operations to upload it to heroku.
+
+**LOCALLY (NOT IN HEROKU):** 
+* `python manage.py makemigrations accounts`
+* `python manage.py migrate`
 
 ### How to deploy on heroku: 
 
@@ -35,6 +41,7 @@ The application should now be deployed.
 Open it with: 
 
 `heroku open -a booksy-es2021`
+
 
 ### LOGS 
 
