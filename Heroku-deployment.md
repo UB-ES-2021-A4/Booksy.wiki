@@ -11,6 +11,22 @@ Copy the static folder to the root of the project (It should be on the same leve
 Now create a folder called **templates**, copy to this folder the index.html file that you will find on your build folder.
 
 ### Database:
+We need to modify booksy/setting.py:
+
+You will find this:
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql_psycopg2',
+        'NAME': '',
+        'USER': '',
+        'PASSWORD': '',
+        'HOST': '',
+        'PORT': '',
+    }
+}
+
+Now go to our heroku project and go to 
 
 Every time we change the database we need to perform the following operations to upload it to heroku.
 
