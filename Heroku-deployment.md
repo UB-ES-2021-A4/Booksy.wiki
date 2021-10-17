@@ -12,6 +12,8 @@ Now create a folder called **templates**, copy to this folder the index.html fil
 
 ### Database
 
+Every time we change the database we need to perform the following operations to upload it to heroku.
+
 Go to our heroku project and click on heroku postgres below Installed add-ons label.
 Go to Settings and on Database Credentials click on View Credentials at the right.
 
@@ -53,9 +55,6 @@ It should look something like this (an example with fake credentials):
 ```
 **DISCLAIMER!** 
 **DO NOT upload heroku's database credentials to github!!!!!**
-
-Every time we change the database we need to perform the following operations to upload it to heroku.
-
 **LOCALLY (NOT IN HEROKU):** 
 * `python manage.py makemigrations accounts`
 * `python manage.py migrate`
