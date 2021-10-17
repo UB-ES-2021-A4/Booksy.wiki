@@ -1,6 +1,6 @@
 ## Which database are we using?
 
-In this project we're using [PostgreSQL 14](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads) and SQLite3. PostgreSQL is a relational database, so it has limitations like being unable to create lists inside a table. Because of these limitations sometimes we have to think outside the typical programming solutions that we do. SQLite3 is also a relational Database, but it'll only be used for the development of the project.
+In this project we're using [PostgreSQL 14](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads) and [SQLite3](https://www.sqlite.org/index.html). PostgreSQL is a relational database, so it has limitations like being unable to create lists inside a table. Because of these limitations sometimes we have to think outside the typical programming solutions that we do. SQLite3 is also a relational Database, but it'll only be used for the development of the project.
 
 Without further ado, we'll explain how to add or modify tables with Django.
 
