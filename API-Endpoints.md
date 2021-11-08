@@ -9,7 +9,7 @@ This resource gives access to the admin portal provided by Django. It's useful f
 ## POST
 This endpoint gives the access to the log in resource. In order to do it you have to provide a username and password. The returned data should be a token for the user.
 
-# api/signUp/
+# api/signUp
 > Options: GET, POST
 
 ## GET
@@ -52,3 +52,27 @@ Requires:
 `user auth`: The user deleting the item has to be authorized to check if the user deleting the product is the one who uploaded it.
 
 
+# api/image/
+> Options: GET, POST, PATCH, DELETE
+## GET
+Requires:
+'?id=XX': On the search bar, it's the product ID not the image id. This will return the path to the image related to the product.
+
+## POST
+Requires:
+`id`: This ID is the product ID we want to create a relation with.
+`file`: This file will be the image. The name doesn't matter as it will be treated in order to prevent overwriting.
+
+## PATCH
+`id`: This ID is the product ID we want to create a relation with.
+`file`: This file will be the new image. The name doesn't matter as it will be treated in order to prevent overwriting.
+`user auth`: Authenticated user to check if it's the same one who created the product.
+
+## DELETE
+
+# api/category/
+> Options: GET
+## GET
+Returns a list of all the current available categories.
+`category_name`: Code of 2 chars of the category.
+`catgory_description`: Full string of the category name.
