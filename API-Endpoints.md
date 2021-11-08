@@ -26,53 +26,53 @@ This request needs:
 The get option retrieves a list of all the products in the web's database. There can be two attributes provided: `?id=X`, will return only the product with the given ID. `?category='XX'`, will return a list of all the products with the given category.
 
 ## POST
-Requires:
-`category`: Two char long category code.
-`user`: id number of an existing username.
-`title`: String up to 250 chars.
-`description`: String up to 1000 chars.
-`author`: String up to 50 chars.
-`price`: Float.
-
+Requires:<br/>
+`category`: Two char long category code.<br/>
+`user`: id number of an existing username.<br/>
+`title`: String up to 250 chars.<br/>
+`description`: String up to 1000 chars.<br/>
+`author`: String up to 50 chars.<br/>
+`price`: Float.<br/>
+<br/>
 An image should be asked by the frontend in another step.
 
 ## PATCH
-Requires:
-`id`: Integer id of the existing product.
-`category`: Two char long category code.
-`user`: id number of an existing username, must be the creator of the product in the first place.
-`title`: String up to 250 chars.
-`description`: String up to 1000 chars.
-`author`: String up to 50 chars.
-`price`: Float.
-
+Requires:<br/>
+`id`: Integer id of the existing product.<br/>
+`category`: Two char long category code.<br/>
+`user`: id number of an existing username, must be the creator of the product in the first place.<br/>
+`title`: String up to 250 chars.<br/>
+`description`: String up to 1000 chars.<br/>
+`author`: String up to 50 chars.<br/>
+`price`: Float.<br/>
+<br/>
 ## DELETE
-Requires:
-`?id=X`: Integer with the id number on the search bar.
-`user auth`: The user deleting the item has to be authorized to check if the user deleting the product is the one who uploaded it.
+Requires:<br/>
+`?id=X`: Integer with the id number on the search bar.<br/>
+`user auth`: The user deleting the item has to be authorized to check if the user deleting the product is the one who uploaded it.<br/>
 
 
 # api/image/
 > Options: GET, POST, PATCH, DELETE
 ## GET
-Requires:
-'?id=XX': On the search bar, it's the product ID not the image id. This will return the path to the image related to the product.
+Requires:<br/>
+'?id=XX': On the search bar, it's the product ID not the image id. This will return the path to the image related to the product.<br/>
 
 ## POST
-Requires:
-`id`: This ID is the product ID we want to create a relation with.
-`file`: This file will be the image. The name doesn't matter as it will be treated in order to prevent overwriting.
+Requires:<br/>
+`id`: This ID is the product ID we want to create a relation with.<br/>
+`file`: This file will be the image. The name doesn't matter as it will be treated in order to prevent overwriting.<br/>
 
 ## PATCH
-`id`: This ID is the product ID we want to create a relation with.
-`file`: This file will be the new image. The name doesn't matter as it will be treated in order to prevent overwriting.
-`user auth`: Authenticated user to check if it's the same one who created the product.
+`id`: This ID is the product ID we want to create a relation with.<br/>
+`file`: This file will be the new image. The name doesn't matter as it will be treated in order to prevent overwriting.<br/>
+`user auth`: Authenticated user to check if it's the same one who created the product.<br/>
 
 ## DELETE
 
 # api/category/
 > Options: GET
 ## GET
-Returns a list of all the current available categories.
-`category_name`: Code of 2 chars of the category.
-`catgory_description`: Full string of the category name.
+Returns a list of all the current available categories.<br/>
+`category_name`: Code of 2 chars of the category.<br/>
+`catgory_description`: Full string of the category name.<br/>
