@@ -1,4 +1,4 @@
-In this page are explained, as an overview, the endpoints of the API and the different options that they grant. The given paths will be only the resource path, we asume that you have already introduced the hostname and the port, if necessary.
+In this page are explained, as an overview, the endpoints of the API and the different options that they grant. The given paths will be only the resource path, we assume that you have already introduced the hostname and the port, if necessary.
 
  # /admin
 > :warning: **This option should only be used when debugging**
@@ -75,4 +75,6 @@ Requires:<br/>
 ## GET
 Returns a list of all the current available categories.<br/>
 `category_name`: Code of 2 chars of the category.<br/>
-`catgory_description`: Full string of the category name.<br/>
+`category_description`: Full string of the category name.<br/>
+<br/>
+Alternatively, if `?category=XX` is given, the GET request will try to return the `category_name` and the `category_description`.
