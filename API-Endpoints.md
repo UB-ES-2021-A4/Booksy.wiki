@@ -56,7 +56,7 @@ Requires:<br/>
 > Options: GET, POST, PATCH, DELETE
 ## GET
 Requires:<br/>
-'?id=XX': On the search bar, it's the product ID not the image id. This will return the path to the image related to the product.<br/>
+`?id=XX`: On the search bar, it's the product ID not the image id. This will return the path to the image related to the product.<br/>
 
 ## POST
 Requires:<br/>
