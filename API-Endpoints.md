@@ -4,12 +4,12 @@ In this page are explained, as an overview, the endpoints of the API and the dif
 > :warning: **This option should only be used when debugging**
 This resource gives access to the admin portal provided by Django. It's useful for debugging and administrative purposes.
 
-# api/login/
+# api/account/login/
 > OPTIONS: POST
 ## POST
 This endpoint gives the access to the log in resource. In order to do it you have to provide a username and password. The returned data should be a token for the user.
 
-# api/signUp
+# api/account/signup/
 > Options: GET, POST
 
 ## GET
@@ -52,7 +52,7 @@ Requires:<br/>
 `user auth`: The user deleting the item has to be authorized to check if the user deleting the product is the one who uploaded it.<br/>
 
 
-# api/image/
+# api/product/image/
 > Options: GET, POST, PATCH, DELETE
 ## GET
 Requires:<br/>
@@ -70,7 +70,7 @@ Requires:<br/>
 
 ## DELETE
 
-# api/category/
+# api/product/category/
 > Options: GET
 ## GET
 Returns a list of all the current available categories.<br/>
