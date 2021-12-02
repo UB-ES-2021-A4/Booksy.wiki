@@ -24,6 +24,7 @@ This request needs:
 
 ## GET
 The get option retrieves a list of all the products in the web's database. There can be two attributes provided: `?id=X`, will return only the product with the given ID. `?category='XX'`, will return a list of all the products with the given category.
+If  `?search='string'` is provided, the endpoint will return a list of all the products containing the requested string, being case insensitive.
 
 ## POST
 Requires:<br/>
