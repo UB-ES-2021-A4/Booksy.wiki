@@ -30,10 +30,10 @@ The architecture of the FrontEnd is divided into the build folder, the node_modu
 The files directly inside the src folder keep the web running and they use the files inside the directories of the src folder. These directories are classified depending on the task the files inside them perform:<br/>
 
 `Cart`: directory with all the wizard steps for buying products on the web. <br/>
-`HomePage`: directory with the main page of the web that redirects to the rest URLS<br/>
-'Layout`: directory with the Header, NavBar and Footer of the web. These parts will always be displayed.<br/>
-`pictures`: directory with all the static pictures of the web's content.<br/>
-`Profile`: directory with the profile files and how to edit them.<br/>
-`Start`: directory with the files that appear went you are not logged in.<br/>
-`UserAccount`: directory with the login and signup pages.<br/>
+`HomePage`: directory with the main page of the web that redirects to the rest of URLs. <br/>
+'Layout`: directory with the Header, NavBar and Footer of the web. These parts will always be displayed. <br/>
+`pictures`: directory with all the static pictures of the web's content. <br/>
+`Profile`: directory with the profile files and how to edit them. <br/>
+`Start`: directory with the files that appear went you are not logged in. <br/>
+`UserAccount`: directory with the login and signup pages. <br/>
 
