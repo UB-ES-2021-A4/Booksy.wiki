@@ -1,24 +1,60 @@
-In this page are explained, as an overview, the endpoints of the API and the different options that they grant. The given paths will be only the resource path, we assume that you have already introduced the hostname and the port, if necessary.
+On this page are explained, as an overview, the endpoints of the API and the different options that they grant. The given paths will be only the resource path, we assume that you have already introduced the hostname and the port, if necessary.
 
- # /admin
+<h2>
+
+```diff
+/admin
+```
+
+</h2>
 > :warning: **This option should only be used when debugging**
 This resource gives access to the admin portal provided by Django. It's useful for debugging and administrative purposes.
 
+
+
+<h2>
+
+```diff
+/api/account
+```
+
+</h2>
+
 # api/account/login/
-> OPTIONS: POST
-## POST
-This endpoint gives the access to the log in resource. In order to do it you have to provide a username and password. The returned data should be a token for the user.
+> OPTIONS: GET, POST
 
+### GET
+This endpoint retrieves the user's information in the web's database. In order to do it, you have to provide the user's ID. The returned data should contain the following information: user's ID, First name of the user, Last name of the user, username, email and profile image.
+
+### POST
+This endpoint gives access to the login resource. In order to do it, you have to provide a username and password. The returned data should be a token for the user.
+
+<br/>
 # api/account/signup/
-> Options: GET, POST
-
-## GET
-Non idea
+> Options: POST
 
 ## POST
-This request needs: 
+This endpoint gives creates the new user's account and profile. In order to do it, you have to provide a  form with the following data: First name, Last name, email, username and password. The user's profile image will be set as the default image and users can change it whenever they want.
+
+<br/>
+
+# api/account/profile/
+> Options: GET, PATCH
+
+### GET
+This endpoint updates the user's profile stored in the web's database. In order to do it, you have to provide the user's ID. There shouldn't be any returned data.
+
+### PATCH
+This endpoint gives access to the profile resource of a user. In order to do it, you have to provide an account ID. The returned data should be the serialized user's profile information and status code 200.
 
 
+<h2>
+
+```diff
+/api/product
+```
+
+</h2>
 # api/product/
 > Options: GET, POST, PATCH, DELETE
 
@@ -57,7 +93,7 @@ Requires:<br/>
 > Options: GET, POST, PATCH, DELETE
 ## GET
 Requires:<br/>
-`?id=XX`: On the search bar, it's the product ID not the image id. This will return the path to the image related to the product.<br/>
+`?id=XX`: On the search bar, it's the product ID, not the image id. This will return the path to the image related to the product.<br/>
 
 ## POST
 Requires:<br/>
@@ -79,3 +115,16 @@ Returns a list of all the current available categories.<br/>
 `category_description`: Full string of the category name.<br/>
 <br/>
 Alternatively, if `?category=XX` is given, the GET request will try to return the `category_name` and the `category_description`.
+
+<h2>
+
+```diff
+/api/buy
+```
+
+</h2>
+
+# api/buy/
+> Options: POST
+
+## POST
