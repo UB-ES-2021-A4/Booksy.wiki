@@ -144,7 +144,7 @@ Alternatively, if `?category=XX` is given, the GET request will try to return th
 > Options: POST
 
 ## POST
-This endpoint needs a form file with the following information:
+This endpoint needs a form file with the following information: <br/>
 `ids`: Lis of the IDS of all items the user is buying.<br/>
 `first_name`: First name of the client.<br/>
 `last_name`: Last name of the client.<br/>
